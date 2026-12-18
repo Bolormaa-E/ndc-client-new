@@ -164,16 +164,16 @@ const Banner = ({ size, color }) => {
             </ul>
           </div>
       </div> */}
-       {/* <div className="flex flex-col md:flex-row items-center gitjustify-center md:gap-6 lg:gap-10 py-4 md:py-6 px-4 md:px-8 overflow-hidden"> 
+       <div className="flex flex-col md:flex-row items-center justify-center md:gap-6 lg:gap-10 py-4 md:py-6 px-4 md:px-8 overflow-hidden"> 
           <div className="w-full md:w-1/2 mb-6 md:mb-0">
-            <iframe 
-                className="w-full h-[240px] sm:h-[320px] md:h-[380px] lg:h-[440px]"
-                src="../../image/ndc.mp4"
-                title="Video player"
-                frameBorder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowFullScreen
-            ></iframe>
+            <video
+                className="w-full h-[240px] sm:h-[320px] md:h-[380px] lg:h-[440px] object-cover"
+                src="/videos/ndc.mp4"
+                controls
+                playsInline
+                preload="metadata"
+            />
+
           </div>
           <div className="w-full md:w-1/2">
             <iframe 
@@ -182,7 +182,7 @@ const Banner = ({ size, color }) => {
                 title="Brochure"
             ></iframe>
           </div>
-      </div> */}
+      </div>
    </div>
   )
 }
