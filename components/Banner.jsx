@@ -52,7 +52,7 @@ const Banner = ({ size, color }) => {
           <Image src={cloud1} className="cloud1" alt='cloud1' />
         </div>
       </div>
-      <div className="w-full mx-8 text-text font-bold">
+      {/* <div className="w-full mx-8 text-text font-bold">
           <div className="sm:pb-4  text-center">
             <ul className="grid sm:mt-10 xl:grid-cols-8 2xl:grid-cols-8 lg:grid-cols-3 sm:grid-cols-2 gap-6">
                 <li className='flex items-center justify-center space-x-2'>
@@ -163,8 +163,8 @@ const Banner = ({ size, color }) => {
               
             </ul>
           </div>
-      </div>
-       {/* <div className="flex flex-col md:flex-row items-center justify-center md:gap-6 lg:gap-10 py-4 md:py-6 px-4 md:px-8 overflow-hidden"> 
+      </div> */}
+       <div className="flex flex-col md:flex-row items-center justify-center md:gap-6 lg:gap-10 py-4 md:py-6 px-4 md:px-8 overflow-hidden"> 
           <div className="w-full md:w-1/2 mb-6 md:mb-0">
             <iframe 
                 className="w-full h-[240px] sm:h-[320px] md:h-[380px] lg:h-[440px]"
@@ -182,7 +182,7 @@ const Banner = ({ size, color }) => {
                 title="Brochure"
             ></iframe>
           </div>
-      </div> */}
+      </div>
    </div>
   )
 }

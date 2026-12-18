@@ -10,9 +10,10 @@ import { HiArrowRight, HiArrowLeft } from "react-icons/hi";
 import Image from "next/image"
 import {
   ceo,
+  gen,
   tda,
   tha,
-  yrunhii,
+
   zua,
   gtta,
   rele,
@@ -115,7 +116,7 @@ const ManageTeam = () => {
       <div className="max-w-6xl mx-auto ">
         <Slider {...settings}>
           <div className="w-full">
-            {/*<div className="w-full h-auto flex flex-col lg:flex-row justify-between">
+            <div className="w-full h-auto flex flex-col lg:flex-row justify-between">
               <div className="w-full lg:w-[35%] h-full bg-gray-50 p-8 rounded-lg shadow-shadowOne flex flex-col md:flex-row lg:flex-col gap-8 justify-center md:justify-start lg:justify-center">
                 <Image
                   className="h-72 md:h-32 lg:h-72 rounded-lg object-cover"
@@ -201,9 +202,9 @@ const ManageTeam = () => {
                   </div>
                 </div>
               </div>
-            </div>*/}
+            </div>
           </div>
-          <div className="w-full">
+          {/* <div className="w-full">
             <div className="w-full h-auto flex flex-col lg:flex-row justify-between">
               <div className="w-full lg:w-[35%] h-full bg-gray-50 p-8 rounded-lg shadow-shadowOne flex flex-col md:flex-row lg:flex-col gap-8 justify-center md:justify-start lg:justify-center">
                 <Image
@@ -280,9 +281,87 @@ const ManageTeam = () => {
                 </div>
               </div>
             </div>
+          </div> */}
+          <div className="w-full">
+            <div className="w-full h-auto flex flex-col lg:flex-row justify-between">
+              <div className="w-full lg:w-[35%] h-full bg-gray-50 p-8 rounded-lg shadow-shadowOne flex flex-col md:flex-row lg:flex-col gap-8 justify-center md:justify-start lg:justify-center">
+                <Image
+                  className="h-72 md:h-32 lg:h-72 rounded-lg object-cover"
+                  src={gen}
+                  alt="gen"
+                />
+
+                <div className="w-full flex flex-col justify-end">
+                  <p className="text-md font-bold   mb-2 text-red-500">
+                    “Монгол Улсын Зөвлөх инженер”
+                  </p>
+                  <h3 className="text-2xl font-bold">Чоймоогийн Амарсанаа</h3>
+                  <p className="text-base tracking-wide text-gray-500">
+                    Ерөнхий диспетчер
+                  </p>
+                </div>
+              </div>
+              <div className="w-full lg:w-[60%] h-full flex flex-col justify-between">
+                <div className="w-full h-[70%] py-6 bg-gray-50 rounded-lg shadow-lg p-4 lg:p-8 flex flex-col justify-center gap-4 lg:gap-16">
+                  <div className="flex flex-col justify-between lg:items-left py-6 border-b-2 border-b-gray-600">
+                    <div className="justify-center">
+                      <h3 className="text-md lg:text-md font-medium ">
+                        Боловсролын байдал:
+                      </h3>
+                      <div className="text-sm lg:text-sm">
+                        {" "}
+                        <ul>
+                          <li>
+                            ШУТИС-ийг 1997 онд Цахилгаан эрчим хүчний
+                            автоматжуулалт мэргэжлээр бакалавр
+                          </li>
+                        </ul>
+                        <p className="font-medium py-2">
+                          {" "}
+                          Эрчим хүчний салбарт тасралтгүй 29 дахь жилдээ ажиллаж
+                          байна.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                  <div>
+                    <h3 className="text-md lg:text-md font-medium ">
+                      Ажлын туршлага:
+                    </h3>
+                    <div className="text-sm lg:text-sm  ">
+                      <ul>
+                        <li>1997-2001 онд УБЦШСГ-т РХАА-ийн инженер</li>
+                        <li>
+                          2001-2011 онд “ТБЦДС” ХК-д РХАА-ны ахлах инженер,
+                          албаны дарга
+                        </li>
+                        <li>
+                          2011-2013 онд “Диспетчерийн үндэсний төв” ХХК-ийн РХАА-нд ахлах инженер
+                        </li>
+                        <li>2013-2016 онд “ЦДҮС” ТӨХК-д РХАА-ны дарга</li>
+                        <li>
+                          2016-2018 онд “Диспетчерийн үндэсний төв” ХХК-ийн РХАА-нд нийлмэл реле
+                          хамгаалалтын ахлах инженер
+                        </li>
+                        <li>
+                          2019-2025 онд “Диспетчерийн үндэсний төв” ТӨХХК-ийн Реле хамгаалалт, автоматикийн
+                          албаны дарга
+                        </li>
+                        <li>
+                          2026 оны 1-9 сар “Диспетчерийн үндэсний төв” ТӨХХК-ийн Гүйцэтгэх захирал
+                        </li>
+                          <li>
+                          2026 оны 9-р сараас “Диспетчерийн үндэсний төв” ТӨХХК-ийн Ерөнхий диспетчерээр ажиллаж байна.
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
           <div className="w-full">
-            {/*<div className="w-full h-auto flex flex-col lg:flex-row justify-between">
+            <div className="w-full h-auto flex flex-col lg:flex-row justify-between">
               <div className="w-full lg:w-[35%] h-full bg-gray-50 p-8 rounded-lg shadow-shadowOne flex flex-col md:flex-row lg:flex-col gap-8 justify-center md:justify-start lg:justify-center">
                 <Image
                   className="h-72 md:h-32 lg:h-72 rounded-lg object-cover"
@@ -363,7 +442,7 @@ const ManageTeam = () => {
                   </div>
                 </div>
               </div>
-            </div>*/}
+            </div>
           </div>
           <div className="w-full">
             <div className="w-full h-auto flex flex-col lg:flex-row justify-between">
@@ -658,7 +737,7 @@ const ManageTeam = () => {
               </div>
             </div>
           </div>
-          <div className="w-full">
+          {/* <div className="w-full">
             <div className="w-full h-auto flex flex-col lg:flex-row justify-between">
               <div className="w-full lg:w-[35%] h-full bg-gray-50 p-8 rounded-lg shadow-shadowOne flex flex-col md:flex-row lg:flex-col gap-8 justify-center md:justify-start lg:justify-center">
                 <Image
@@ -725,7 +804,7 @@ const ManageTeam = () => {
                 </div>
               </div>
             </div>
-          </div>
+          </div> */}
           <div className="w-full">
             <div className="w-full h-full flex flex-col lg:flex-row justify-between">
               <div className="w-full lg:w-[35%] h-full bg-gray-50 p-8 rounded-lg shadow-shadowOne flex flex-col md:flex-row lg:flex-col gap-8 justify-center md:justify-start lg:justify-center">
@@ -865,8 +944,8 @@ const ManageTeam = () => {
               </div>
             </div>
           </div>
-          <div className="w-full">
-            {/*<div className="w-full h-auto flex flex-col lg:flex-row justify-between">
+          {/* <div className="w-full">
+            <div className="w-full h-auto flex flex-col lg:flex-row justify-between">
               <div className="w-full lg:w-[35%] h-full bg-gray-50 p-8 rounded-lg shadow-shadowOne flex flex-col md:flex-row lg:flex-col gap-8 justify-center md:justify-start lg:justify-center">
                 <Image
                   className="h-72 md:h-32 lg:h-72 rounded-lg object-cover"
@@ -927,8 +1006,8 @@ const ManageTeam = () => {
                   </div>
                 </div>
               </div>
-            </div>*/}
-          </div>
+            </div>
+          </div> */}
           <div className="w-full">
             <div className="w-full h-auto flex flex-col lg:flex-row justify-between">
               <div className="w-full lg:w-[35%] h-full bg-gray-50 p-8 rounded-lg shadow-shadowOne flex flex-col md:flex-row lg:flex-col gap-8 justify-center md:justify-start lg:justify-center">
@@ -944,7 +1023,8 @@ const ManageTeam = () => {
                   </p>
                   <h3 className="text-2xl font-bold"> Тогоохүүгийн Бямбажав</h3>
                   <p className="text-base tracking-wide text-gray-500">
-                    Санхүү эдийн засгийн албаны дарга
+                    Санхүү эдийн засгийн албаны Ерөнхий
+                    нягтлан бодогч
                   </p>
                 </div>
               </div>

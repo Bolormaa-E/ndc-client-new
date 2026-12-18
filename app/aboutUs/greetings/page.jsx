@@ -12,7 +12,7 @@ const Greetings = () => {
         {/* Image */}
         <div className="flex justify-center">
           <Image 
-            src="/image/ceo.jpeg"
+            src="/image/ceo.jpg"
             width={500}
             height={500}
             alt="CEO"
@@ -43,7 +43,7 @@ const Greetings = () => {
 
           <div className="mt-6">
             <p className="font-semibold">Хүндэтгэсэн,</p>
-            <p className="text-lg font-bold mt-2">Ч.Амарсанаа</p>
+            <p className="text-lg font-bold mt-2">Г.Балжинням</p>
             <p className="text-sm text-gray-500">Гүйцэтгэх захирал</p>
           </div>
 

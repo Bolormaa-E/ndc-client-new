@@ -1,4 +1,5 @@
 import ceo from "./image/ceo.jpeg";
+import gen from "./image/gen.jpg";
 import yrunhii from "./image/yrunhii.jpg";
 import zua from "./image/zua.jpg";
 import tda from "./image/tda.jpg";
@@ -13,6 +14,7 @@ import seza from "./image/seza.png";
 
 export {
   ceo,
+  gen,
   yrunhii,
   zua,
   tda,
